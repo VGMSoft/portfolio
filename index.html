@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Virgile Guglielmi — Portfolio</title>
+  <meta name="description" content="CV interactif, missions, portfolio et compétences de Virgile Guglielmi.">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <canvas id="pcb" aria-hidden="true"></canvas>
+  <div class="vignette" aria-hidden="true"></div>
+
+  <header class="nav">
+    <a class="logo" href="#hero" aria-label="Retour en haut"><span class="logo-chip">VG</span></a>
+    <button class="nav-toggle" aria-expanded="false" aria-controls="nav-links" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="nav-links">
+      <a href="#profil">Profil</a>
+      <a href="#parcours">Parcours</a>
+      <a href="#missions">Missions</a>
+      <a href="#portfolio">Portfolio</a>
+      <a href="#competences">Compétences</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <p class="mono prompt"><span class="accent">~/virgile</span> $ ./init --portfolio</p>
+      <h1 id="hero-name"></h1>
+      <p class="hero-role mono"><span id="hero-typed"></span><span class="caret">▍</span></p>
+      <p id="hero-tagline" class="hero-tagline"></p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="#missions">Voir mes missions</a>
+        <a class="btn" href="#contact">Me contacter</a>
+      </div>
+      <p class="hint mono">Astuce : clique sur le fond pour envoyer du courant ⚡</p>
+      <a class="scroll-down" href="#profil" aria-label="Défiler vers le profil"></a>
+    </section>
+
+    <section id="profil" class="section">
+      <h2 class="section-title"><span class="mono">01 //</span> Profil</h2>
+      <div class="profil-grid">
+        <div class="card reveal" id="about"></div>
+        <div class="stats reveal" id="stats"></div>
+      </div>
+    </section>
+
+    <section id="parcours" class="section">
+      <h2 class="section-title"><span class="mono">02 //</span> Parcours</h2>
+      <div class="toolbar reveal">
+        <div class="tabs" role="tablist">
+          <button role="tab" class="tab active" data-tab="experience" aria-selected="true">Expériences</button>
+          <button role="tab" class="tab" data-tab="education" aria-selected="false">Formation</button>
+        </div>
+        <a class="btn btn-small" id="cv-download" href="#" download>Télécharger le CV (PDF)</a>
+      </div>
+      <ol class="timeline reveal" id="timeline"></ol>
+    </section>
+
+    <section id="missions" class="section">
+      <h2 class="section-title"><span class="mono">03 //</span> Missions chez Implid</h2>
+      <p class="section-intro" id="missions-intro"></p>
+      <div class="grid" id="missions-grid"></div>
+    </section>
+
+    <section id="portfolio" class="section">
+      <h2 class="section-title"><span class="mono">04 //</span> Portfolio</h2>
+      <div class="filters reveal" id="portfolio-filters"></div>
+      <div class="grid" id="portfolio-grid"></div>
+    </section>
+
+    <section id="competences" class="section">
+      <h2 class="section-title"><span class="mono">05 //</span> Compétences</h2>
+      <p class="section-intro">Clique sur une techno pour voir où je l'ai utilisée dans mes missions, mon parcours et mes projets.</p>
+      <div class="skills" id="skills"></div>
+    </section>
+
+    <section id="contact" class="section">
+      <h2 class="section-title"><span class="mono">06 //</span> Contact</h2>
+      <div class="card contact-card reveal" id="contact-card"></div>
+    </section>
+  </main>
+
+  <footer class="footer mono">© <span id="year"></span> Virgile Guglielmi · fait main, alimenté en 3,3 V</footer>
+
+  <div class="filter-chip" id="filter-chip" hidden>
+    <span class="mono">filtre :</span> <strong id="filter-name"></strong>
+    <span id="filter-count"></span>
+    <button id="filter-clear" aria-label="Retirer le filtre">✕</button>
+  </div>
+
+  <dialog id="mission-dialog" class="dialog">
+    <button class="dialog-close" aria-label="Fermer">✕</button>
+    <div id="dialog-content"></div>
+  </dialog>
+
+  <script src="js/data.js"></script>
+  <script src="js/pcb.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

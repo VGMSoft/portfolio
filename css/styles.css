@@ -343,3 +343,6 @@ nav a.active { color: var(--accent); }
 }
 .filter-chip { max-width: calc(100vw - 24px); white-space: nowrap; } .filter-chip #filter-count { overflow: hidden; text-overflow: ellipsis; }
 .project-thumb.contain { background-color: #eef3f1; background-size: contain; background-repeat: no-repeat; background-position: center; background-origin: content-box; padding: 28px 40px; }
+.btn-social svg { width: 18px; height: 18px; flex-shrink: 0; }
+.btn-social:not(.btn-primary) svg { color: var(--accent); }
+.hero { position: relative; }

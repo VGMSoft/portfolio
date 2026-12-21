@@ -15,6 +15,7 @@ window.SITE = {
     email: 'virgile.gug@gmail.com',
     linkedin: 'https://www.linkedin.com/in/virgileguglielmi/',
     github: 'https://github.com/VGMSoft',
+    google: '', // lien du profil Google, à ajouter
     cvPdf: '', // ex. 'assets/cv-virgile-guglielmi.pdf'
     availability: 'En poste chez implid Partners',
     stats: [

@@ -13,7 +13,7 @@ window.SITE = {
       "Je fais le lien entre les applications métier et celles et ceux qui les utilisent : support, paramétrage, développement et accompagnement au changement.",
     location: 'Lyon',
     email: 'virgile.gug@gmail.com',
-    linkedin: '', // ex. 'https://www.linkedin.com/in/ton-profil'
+    linkedin: 'https://www.linkedin.com/in/virgileguglielmi/',
     github: 'https://github.com/VGMSoft',
     cvPdf: '', // ex. 'assets/cv-virgile-guglielmi.pdf'
     availability: 'En poste chez implid Partners',
